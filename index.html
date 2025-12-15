@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Screen Time</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="app">
+        <h1>Screen Time</h1>
+        <section class="apps" id="apps"></section>
+        <section class="panel">
+            <p class="active">No app running</p>
+            <div class="ring-container">
+                <svg class="ring" width="140" height="140">
+                    <circle cx="70" cy="70" r="60"></circle>
+                </svg>
+                <div class="timer">00:00</div>
+            </div>
+            <button id="stopBtn" disabled>Stop</button>
+            <p class="total">Total today: 00:00</p>
+        </section>
+        <section class="stats">
+            <div class="history">
+                <h2>Tuesday, Dec 16</h2>
+                <ul id="history"></ul>
+            </div>
+
+            <div class="chart">
+                <h2>Usage</h2>
+                <canvas id="chart"></canvas>
+                <div class="legend" id="legend"></div>
+            </div>
+        </section>
+
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>
